@@ -1,0 +1,20 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Data / outputs (keep repo light — data is usually not versioned)
+data/*.csv
+outputs/*.csv
+
+# OS / editor
+.DS_Store
+.vscode/
